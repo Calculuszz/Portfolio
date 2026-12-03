@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="702" viewBox="0 0 1080 702">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="72%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0B0E1D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="702" fill="#0B0E1D"/>
+  <rect width="1080" height="702" fill="url(#grid)"/>
+  <rect width="1080" height="702" fill="url(#glow)"/>
+  <rect x="48" y="48" width="984" height="606" rx="18" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="88" cy="88" r="7" fill="#818CF8"/>
+  <circle cx="114" cy="88" r="7" fill="#FFFFFF" fill-opacity="0.25"/>
+  <circle cx="140" cy="88" r="7" fill="#FFFFFF" fill-opacity="0.25"/>
+  <text x="88" y="309" font-family="Arial Black, sans-serif" font-weight="900" font-size="77" fill="#FFFFFF" letter-spacing="-2">Aura AI</text>
+  <text x="88" y="379" font-family="Consolas, monospace" font-weight="700" font-size="24" fill="#818CF8" letter-spacing="2">PYTHON · INVISIBLE GUARDIAN</text>
+  <rect x="88" y="567" width="620" height="52" rx="8" fill="#FFFFFF" fill-opacity="0.06" stroke="#818CF8" stroke-opacity="0.45"/>
+  <text x="112" y="601" font-family="Consolas, monospace" font-weight="700" font-size="21" fill="#FFFFFF" letter-spacing="1.2">REAL-TIME AI PROTECTION</text>
+</svg>

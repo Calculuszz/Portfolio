@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#E3F2F0"/>
+  <circle cx="500" cy="500" r="280" fill="#09181C"/>
+  <text x="500" y="580" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="220" fill="#2DD4BF" letter-spacing="-4">SS</text>
+  <text x="500" y="944" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="22" fill="#09181C" opacity="0.7" letter-spacing="3">SAFE-TO-SPEND — VIEW CASE STUDY</text>
+</svg>

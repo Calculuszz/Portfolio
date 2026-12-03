@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "tiktok";
+  src: url("/fonts/TikTokSans.ttf") format("truetype");
+  font-weight: 100 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "mono";
+  src: url("/fonts/GeistMono.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "tronica-mono";
+  src: url("/fonts/DepartureMono-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --label: 0, 0, 0;
+  --label-d: 54, 54, 48;
+  --background-deep: 251, 250, 244;
+  --label-1: rgba(var(--label), 1);
+  --label-2: rgba(var(--label-d), 0.6);
+  --label-3: rgba(var(--label-d), 0.32);
+  --label-4: rgba(var(--label-d), 0.18);
+  --line: rgba(var(--label-d), 0.1);
+  --background-1: rgb(var(--background-deep));
+  --background-elevated: #efede7;
+  --cubic-66: cubic-bezier(0.66, 0, 0.01, 1);
+  --selection-bg: #c0fe04;
+  --code-comment: rgba(var(--label-d), 0.45);
+  --code-string: #00784a;
+  --code-number: #8a6a00;
+  --code-keyword: #5e53e3;
+  --code-function: #0077bc;
+  --code-tag: #c0434c;
+  --code-operator: rgba(var(--label-d), 0.75);
+}
+
+.dark {
+  color-scheme: dark;
+  --label: 255, 255, 255;
+  --label-d: 230, 232, 232;
+  --background-deep: 15, 17, 17;
+  --label-1: rgba(var(--label), 1);
+  --label-2: rgba(var(--label-d), 0.6);
+  --label-3: rgba(var(--label-d), 0.32);
+  --label-4: rgba(var(--label-d), 0.16);
+  --line: rgba(var(--label-d), 0.08);
+  --background-1: rgb(var(--background-deep));
+  --background-elevated: #191b1b;
+  --code-comment: rgba(var(--label-d), 0.5);
+  --code-string: #80daac;
+  --code-number: #ebc669;
+  --code-keyword: #afb6ff;
+  --code-function: #8dcbff;
+  --code-tag: #ffa3a3;
+  --code-operator: rgba(var(--label-d), 0.85);
+}
+
+@theme {
+  --font-sans: "tiktok", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "mono", ui-monospace, SFMono-Regular, monospace;
+  --font-mono-2: "tronica-mono", ui-monospace, monospace;
+  --color-l1: var(--label-1);
+  --color-l2: var(--label-2);
+  --color-l3: var(--label-3);
+  --color-line: var(--line);
+  --color-b1: var(--background-1);
+  --color-be: var(--background-elevated);
+  --color-selection: var(--selection-bg);
+  --ease-66: var(--cubic-66);
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  scrollbar-width: none;
+  background-color: var(--background-1);
+  color: var(--label-1);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--selection-bg);
+  color: #000000;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.shape-rendering-crispEdges {
+  shape-rendering: crispEdges;
+}
+
+@keyframes caret-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.caret-blink {
+  animation: caret-blink 1s step-end infinite;
+}
+
+@keyframes signDraw {
+  from {
+    stroke-dashoffset: 1200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.svg-sign-path {
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 0;
+  animation: signDraw 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+iframe {
+  max-width: 100%;
+  box-shadow: 0 0 0 1px var(--line);
+  background-color: rgba(var(--label-d), 0.05);
+  border: 0;
+  border-radius: 0.75rem !important;
+}
